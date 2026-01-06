@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shoe Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <h1>👟 Shoe Store</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-text">
+        <h2>Step Into Style</h2>
+        <p>Best Quality Shoes for Everyone</p>
+        <button onclick="scrollToProducts()">Shop Now</button>
+    </div>
+</section>
+
+<!-- Products -->
+<section id="products" class="section">
+    <h2>Our Shoes</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="images/shoe1.jpg">
+            <h3>Running Shoes</h3>
+            <p>$60</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/shoe2.jpg">
+            <h3>Casual Shoes</h3>
+            <p>$45</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/shoe3.jpg">
+            <h3>Formal Shoes</h3>
+            <p>$80</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+        Shoe Store provides premium quality shoes with modern designs.
+        Our mission is comfort, style, and durability.
+    </p>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <form onsubmit="return submitForm()">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Shoe Store | Student Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
